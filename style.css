@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #f6f7fb; }
+
+.app { max-width: 860px; margin: 0 auto; padding: 16px; min-height: 100vh; display: flex; flex-direction: column; gap: 12px; }
+
+.header { display: flex; justify-content: space-between; align-items: center; background: white; padding: 12px 14px; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.header h1 { margin: 0; font-size: 18px; }
+.header p { margin: 2px 0 0; color: #666; font-size: 13px; }
+
+.chat { flex: 1; background: white; border-radius: 14px; padding: 14px; overflow: auto; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.msg { max-width: 80%; padding: 10px 12px; border-radius: 12px; margin: 8px 0; line-height: 1.35; white-space: pre-wrap; }
+.user { margin-left: auto; background: #e9f1ff; }
+.bot { margin-right: auto; background: #f2f2f2; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 0; background: white; padding: 8px 10px; border-radius: 999px; box-shadow: 0 1px 6px rgba(0,0,0,.06); cursor: pointer; font-size: 13px; }
+.chip:hover { background: #f3f6ff; }
+
+.composer { display: flex; gap: 8px; }
+.composer input { flex: 1; padding: 12px; border-radius: 12px; border: 1px solid #ddd; }
+.composer button { padding: 12px 14px; border-radius: 12px; border: 0; background: #1f6feb; color: white; cursor: pointer; }
+.composer button:hover { opacity: .95; }
+
+.secondary { border: 1px solid #ddd; background: white; padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+.footer { text-align: center; color: #777; }

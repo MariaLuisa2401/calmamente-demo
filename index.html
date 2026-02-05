@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CalmaMente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>CalmaMente</h1>
+        <p>Supporto leggero per studio e stress (demo)</p>
+      </div>
+      <button id="resetBtn" class="secondary">Reset</button>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite"></main>
+
+    <div class="chips">
+      <button class="chip" data-text="Mi sento in ansia per un esame. Puoi aiutarmi a fare un passo piccolo?">Mi sento in ansia</button>
+      <button class="chip" data-text="Non riesco a iniziare a studiare. Mi fai un micro-obiettivo da 10 minuti?">Sono bloccata</button>
+      <button class="chip" data-text="Mi proponi una pausa di 1 minuto con respirazione o grounding?">Pausa 1 min</button>
+      <button class="chip" data-text="Mi aiuti a creare un piano di studio leggero per oggi (micro-obiettivi)?">Piano di oggi</button>
+    </div>
+
+    <form id="form" class="composer">
+      <input id="input" type="text" placeholder="Scrivi qui..." autocomplete="off" />
+      <button type="submit">Invia</button>
+    </form>
+
+    <footer class="footer">
+      <small>Nota: prototipo didattico. Non è un servizio clinico.</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
